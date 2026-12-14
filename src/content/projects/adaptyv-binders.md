@@ -246,7 +246,12 @@ platform prepends one.
 ## Known Limitations
 
 - No experimental result has come back yet. Everything above is a statement about what was
-  measured in silico and about which measurements survived their own controls.
+  measured in silico and about which measurements survived their own controls. The
+  organizers' selection results have since arrived: seventeen designs across three of the
+  five challenges were recommended for testing, and the KRAS G12D panel ranked first of 76
+  in its track. [A retrospective on the published rubric](/blog/2026/reverse-engineering-the-grader/)
+  works through where this pipeline's own rankings diverged from the screens that graded
+  them. Those are selection outcomes, not measurements.
 - Thermostability has no proxy in this campaign beyond ESMFold pLDDT and self-consistency
   RMSD, and non-specific binding outside one challenge has only sequence-level evidence:
   net charge, hydrophobic patch length and glycosylation sequons. No off-target structure
