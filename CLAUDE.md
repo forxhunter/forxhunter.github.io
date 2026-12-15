@@ -85,6 +85,16 @@ Markdown passes through, which is how that post's figure panels and the project 
 There is **no emoji-shortcode plugin**. Jekyll expanded `:world_map:` through jemoji;
 Astro does not. Write the emoji character itself.
 
+**Escape dollar signs as `\$`.** `remark-math` is registered globally in
+`astro.config.mjs` and KaTeX's CSS is bundled into `global.css`, so math is parsed in
+every Markdown file. The `math` frontmatter field is declared in the posts schema but
+nothing reads it: `math: false` does not turn math off. Any two `$` in one paragraph
+become an inline formula, so `$14.3 billion … $1 billion` renders as italic math and
+swallows the words and links between them. A lone `$` in its paragraph happens to render
+literally, which is why `plug-not-fork` and `whole-cell-model-overview` look fine today;
+they are one edit away from breaking. Escape currency anyway, and check a built page for
+`class="katex"` when a post mentions money.
+
 ### CSS
 
 - Tailwind v4 via `@tailwindcss/vite` — no `tailwind.config.js`
@@ -196,6 +206,7 @@ warnings.
 | A URL 404s after a rename               | `generateId: keepPath` — ids are the file path, verbatim            |
 | LaTeX breaks the build                  | Keep the file `.md`; MDX reads `{` as JavaScript                    |
 | Emoji shows as `:name:`                 | No jemoji; write the character                                      |
+| Prices render as italic math            | `remark-math` is global; escape currency as `\$`                    |
 | Date test fails locally only            | Timezone — `vitest.setup.ts` pins UTC                               |
 | `git status` shows ~100 changed files   | `yarn format` ran; `git diff --name-only` shows the real set        |
 | A commit is missing most of its changes | `git add` hit a bad path and staged nothing; check `--cached` first |
