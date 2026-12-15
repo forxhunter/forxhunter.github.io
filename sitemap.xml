@@ -37,6 +37,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://forxhunter.github.io/blog/2026/missing-layer-rl-post-training/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://forxhunter.github.io/blog/2026/reverse-engineering-the-grader/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
