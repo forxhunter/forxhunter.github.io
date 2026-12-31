@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title desc">
+  <title id="title">FoldBench v1 interface success rates</title>
+  <desc id="desc">On protein pairs and antibody–antigen complexes, AlphaFold 3 scored 72.93% and 47.90%, Chai-1 scored 68.53% and 23.64%, and Boltz-1 scored 68.25% and 33.54%.</desc>
+  <style>
+    text { font: 11px Arial, sans-serif; fill: #314257; text-anchor: middle }
+    .grid { stroke: #d9e2e7; stroke-dasharray: 3 3 }
+    g.scores text { paint-order: stroke; stroke: white; stroke-width: 3px }
+    .model { font-weight: bold }
+    .pair { fill: #008b80 }
+    .antibody { fill: #5677d4 }
+    @media (min-width: 350px) { text { font-size: 12px } }
+  </style>
+  <rect width="100%" height="100%" fill="white"/>
+  <g transform="translate(-1 0)">
+    <rect class="pair" x="8%" y="16" width="10" height="10" rx="2"/>
+    <text x="28%" y="25">Protein–protein</text>
+    <rect class="antibody" x="51%" y="16" width="10" height="10" rx="2"/>
+    <text x="73%" y="25">Antibody–antigen</text>
+  </g>
+  <g class="grid">
+    <line x1="5%" x2="95%" y1="74" y2="74"/>
+    <line x1="5%" x2="95%" y1="106" y2="106"/>
+    <line x1="5%" x2="95%" y1="138" y2="138"/>
+  </g>
+  <!-- FoldBench v1, full set. Both series use 1.6 pixels per percentage point. -->
+  <g class="scores">
+    <rect class="pair" x="8.3%" y="53.312" width="9.4%" height="116.688" rx="2"/>
+    <text x="13%" y="47.312">72.9%</text>
+    <rect class="antibody" x="22.3%" y="93.36" width="9.4%" height="76.64" rx="2"/>
+    <text x="27%" y="87.36">47.9%</text>
+    <text class="model" x="20%" y="188">AlphaFold 3</text>
+  </g>
+  <g class="scores">
+    <rect class="pair" x="38.3%" y="60.352" width="9.4%" height="109.648" rx="2"/>
+    <text x="43%" y="54.352">68.5%</text>
+    <rect class="antibody" x="52.3%" y="132.176" width="9.4%" height="37.824" rx="2"/>
+    <text x="57%" y="126.176">23.6%</text>
+    <text class="model" x="50%" y="188">Chai-1</text>
+  </g>
+  <g class="scores">
+    <rect class="pair" x="68.3%" y="60.8" width="9.4%" height="109.2" rx="2"/>
+    <text x="73%" y="54.8">68.3%</text>
+    <rect class="antibody" x="82.3%" y="116.336" width="9.4%" height="53.664" rx="2"/>
+    <text x="87%" y="110.336">33.5%</text>
+    <text class="model" x="80%" y="188">Boltz-1</text>
+  </g>
+  <line x1="5%" x2="95%" y1="170" y2="170" stroke="#b8c5d0"/>
+</svg>
